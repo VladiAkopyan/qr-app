@@ -1,0 +1,67 @@
+# Байт-код и кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальные окружения
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Файлы сборки и дистрибуции
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Отчеты о тестировании и покрытии
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Специфичные для Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Специфичные для Flask
+instance/
+.webassets-cache
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Статические анализаторы типов
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Дополнительно (для IDE и ОС)
+.vscode/
+.idea/
+.DS_Store
